@@ -14,14 +14,6 @@ A Next.js application that allows users to upload an image, remove its backgroun
 3. The processed image will be displayed in real-time.
 4. Once you are satisfied with the result, click the "Download" button to save the image to your computer.
 
-## Installation
-This project is a Next.js application. To run it locally:
-
-1. Clone the repository:  `git clone https://github.com/ArjunCodess/monotonebg.git`
-2. Navigate to the project directory: `cd monotone-bg`
-3. Install dependencies: `npm install` or `yarn install`
-4. Start the development server: `npm run dev` or `yarn dev`
-
 ## Technologies Used
 * **Next.js:** A React framework for building user interfaces and serverless functions. Used for building the frontend and backend of this application.
 * **React:** A JavaScript library for building user interfaces. Used for building the interactive components of the application.
@@ -64,5 +56,7 @@ Contributions are welcome! Please open an issue or submit a pull request.
 
 ## Testing
 No dedicated testing suite is currently implemented, however, thorough testing may be added in future releases.
+
+<img src="public/monotonebg.png">
 
 *README.md was made with [Etchr](https://etchr.dev)*
